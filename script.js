@@ -19,23 +19,45 @@
 
 //Exercice 2
 
-const voiture1 = { 
-marque: "Renault", 
-modele: "Clio", 
-prix: 13000 
-}; 
-const voiture2 = { 
-marque: "Renault", 
-modele: "Megane", 
-prix: 18000
+// const voiture1 = { 
+// marque: "Renault", 
+// modele: "Clio", 
+// prix: 13000 
+// }; 
+// const voiture2 = { 
+// marque: "Renault", 
+// modele: "Megane", 
+// prix: 18000
+// }
+
+// function compVoitures(voitureA,voitureB){
+//     if (voitureA.prix > voitureB.prix){
+//         console.log("La voiture la plus chère est : ", voitureA.marque, voitureA.modele) 
+//     }
+//     else if (voitureA.prix < voitureB.prix){
+//         console.log("Le voiture la plus chère est :", voitureB.marque, voitureB.modele) 
+//     }
+// }
+// console.log(compVoitures(voiture1,voiture2))
+
+// Exercice 3
+
+const tableau50 = [ 
+523, 12, 87, 432, 234, 91, 678, 45, 234, 12, 
+876, 34, 210, 56, 789, 123, 345, 987, 54, 321, 
+432, 210, 654, 76, 89, 12, 98, 765, 234, 567, 
+890, 12, 345, 678, 901, 234, 567, 123, 876, 543, 
+12, 345, 678, 234, 567, 89, 90, 123, 456, 789 
+];
+
+function plusGrandNombre(tableau){
+    let max = tableau[0]
+    for (i=0; i<tableau.length; i++){
+        if (tableau[i]>max){
+            max = tableau[i]
+        }
+    }
+    console.log("Le plus grand nombre du tablea est :",max)
 }
 
-function compVoitures(voitureA,voitureB){
-    if (voitureA.prix > voitureB.prix){
-        console.log("La voiture la plus chère est : ", voitureA.marque, voitureA.modele) 
-    }
-    else if (voitureA.prix < voitureB.prix){
-        console.log("Le voiture la plus chère est :", voitureB.marque, voitureB.modele) 
-    }
-}
-console.log(compVoitures(voiture1,voiture2))
+console.log(plusGrandNombre(tableau50))
