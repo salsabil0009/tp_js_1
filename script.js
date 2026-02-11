@@ -50,14 +50,26 @@ const tableau50 = [
 12, 345, 678, 234, 567, 89, 90, 123, 456, 789 
 ];
 
-function plusGrandNombre(tableau){
-    let max = tableau[0]
-    for (i=0; i<tableau.length; i++){
-        if (tableau[i]>max){
-            max = tableau[i]
-        }
-    }
-    console.log("Le plus grand nombre du tablea est :",max)
-}
+// function plusGrandNombre(tableau){
+//     let max = tableau[0]
+//     for (i=0; i<tableau.length; i++){
+//         if (tableau[i]>max){
+//             max = tableau[i]
+//         }
+//     }
+//     console.log("Le plus grand nombre du tablea est :",max)
+// }
 
-console.log(plusGrandNombre(tableau50))
+// console.log(plusGrandNombre(tableau50))
+
+// Exercice 4
+
+function multiple6(tableau){
+    let newTableau = []
+    for (i=0;i<tableau.length;i++){
+        if (tableau[i] % 6 == 0) {
+            newTableau.push(tableau[i])
+        }
+    } console.log(newTableau)
+}
+console.log(multiple6(tableau50))
