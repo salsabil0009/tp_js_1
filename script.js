@@ -64,12 +64,24 @@ const tableau50 = [
 
 // Exercice 4
 
-function multiple6(tableau){
-    let newTableau = []
-    for (i=0;i<tableau.length;i++){
-        if (tableau[i] % 6 == 0) {
-            newTableau.push(tableau[i])
+// function multiple6(tableau){
+//     let newTableau = []
+//     for (i=0;i<tableau.length;i++){
+//         if (tableau[i] % 6 == 0) {
+//             newTableau.push(tableau[i])
+//         }
+//     } console.log(newTableau)
+// }
+// console.log(multiple6(tableau50))
+
+// Exercice 5
+
+function multiples(tab, n){
+    let newTab = []
+    for (i=0;i<tab.length;i++){
+        if (tab[i] % n == 0) {
+            newTab.push(tab[i])
         }
-    } console.log(newTableau)
+    } console.log(newTab)
 }
-console.log(multiple6(tableau50))
+console.log(multiples(tableau50,5))
