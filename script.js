@@ -42,13 +42,13 @@
 
 // Exercice 3
 
-const tableau50 = [ 
-523, 12, 87, 432, 234, 91, 678, 45, 234, 12, 
-876, 34, 210, 56, 789, 123, 345, 987, 54, 321, 
-432, 210, 654, 76, 89, 12, 98, 765, 234, 567, 
-890, 12, 345, 678, 901, 234, 567, 123, 876, 543, 
-12, 345, 678, 234, 567, 89, 90, 123, 456, 789 
-];
+// const tableau50 = [ 
+// 523, 12, 87, 432, 234, 91, 678, 45, 234, 12, 
+// 876, 34, 210, 56, 789, 123, 345, 987, 54, 321, 
+// 432, 210, 654, 76, 89, 12, 98, 765, 234, 567, 
+// 890, 12, 345, 678, 901, 234, 567, 123, 876, 543, 
+// 12, 345, 678, 234, 567, 89, 90, 123, 456, 789 
+// ];
 
 // function plusGrandNombre(tableau){
 //     let max = tableau[0]
@@ -76,12 +76,29 @@ const tableau50 = [
 
 // Exercice 5
 
-function multiples(tab, n){
-    let newTab = []
-    for (i=0;i<tab.length;i++){
-        if (tab[i] % n == 0) {
-            newTab.push(tab[i])
+// function multiples(tab, n){
+//     let newTab = []
+//     for (i=0;i<tab.length;i++){
+//         if (tab[i] % n == 0) {
+//             newTab.push(tab[i])
+//         }
+//     } console.log(newTab)
+// }
+// console.log(multiples(tableau50,5))
+
+// Exercice 6
+
+const phrase1 = "Bonjour à tous, et bon courage"
+function blurVoyelles(phrase){
+    let resultat = [];
+    let k = ["a","e","i","o","u","y"];
+    for (let i=0;i<phrase.length;i++){  
+        if (k.includes(phrase[i])){
+            resultat += "*";
         }
-    } console.log(newTab)
+        else 
+            resultat += phrase[i];
+    }
+    console.log(resultat)
 }
-console.log(multiples(tableau50,5))
+console.log(blurVoyelles(phrase1))
